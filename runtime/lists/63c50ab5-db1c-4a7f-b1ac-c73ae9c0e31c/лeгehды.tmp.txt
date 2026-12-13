@@ -6,3 +6,4 @@
 <color=#FF8040>raque</color>
 <color=#FF8040>Zuzu`</color>
 <color=#FF8040>venloren</color>
+<color=#FF8040>Ätera</color>
